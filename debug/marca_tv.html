@@ -282,15 +282,19 @@ function getCountryCode() {
     return 'unknown'
   }
 }
+
 const ad_country_code = getCountryCode();
 let iplatam_countries = [];
 let is_iplatam_country = false;
+
 iplatam_countries = ['AR', 'CO', 'CL', 'MX', 'PE', 'AG', 'AW', 'BB', 'BZ', 'BM', 'KY', 'CR', 'DM', 'DO', 'SV', 'GF', 'GD', 'GP', 'GT', 'HT', 'HN', 'JM', 'NI', 'PA', 'BS', 'BO', 'BR', 'EC', 'PY', 'UY', 'VE', 'GY', 'SR'];
-is_iplatam_country = iplatam_countries.includes(ad_country_code);// Using default_video.json
+is_iplatam_country = iplatam_countries.includes(ad_country_code);
+// Using default_video.json
 var adUnits_video=JSON.parse('{"code":"test-div-video","mediaTypes":{"video":{"playerSize":[640,360],"context":"instream","plcmt":1,"mimes":["video\/mp4","application\/javascript"],"protocols":[2,3,5,6,7],"linearity":1,"api":[1,2],"battr":[13,14],"skippable":true,"playersize":[640,360],"maxduration":30,"minduration":1,"placement":1,"skip":1,"playbackmethod":[3,4,5,6]}},"bids":[{"bidder":"rubicon","params":{"zoneId":3460964,"siteId":96110,"position":"atf","accountId":15366,"video":{"size_id":201}}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"6112271"}},{"bidder":"richaudience","params":{"pid":"ImcSe2TtvR","supplyType":"site"}},{"bidder":"appnexus","params":{"placementId":34117164}},{"bidder":"criteo","params":{"networkId":"1080","pubid":"108879"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1","placementId":"video"}},{"bidder":"equativ","params":{"networkId":"1844","siteId":"99913","pageId":"648549","formatId":"40183"}},{"bidder":"ix","params":{"siteId":"1255722"}}]}');
-if (is_iplatam_country) {
-  adUnits_video=JSON.parse('{"code":"test-div-video","mediaTypes":{"video":{"playerSize":[640,360],"context":"instream","plcmt":1,"mimes":["video\/mp4","application\/javascript"],"protocols":[2,3,5,6,7],"linearity":1,"api":[1,2],"battr":[13,14],"skippable":true,"playersize":[640,360],"maxduration":30,"minduration":1,"placement":1,"skip":1,"playbackmethod":[3,4,5,6]}},"bids":[{"bidder":"appnexus","params":{"placementId":37360802}},{"bidder":"sovrn","params":{"tagid":"1308768"}},{"bidder":"rubicon","params":{"zoneId":4061179,"siteId":186826,"position":"atf","accountId":16946,"video":{"size_id":201}}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82058,"siteId":322114}}]}');
-}
+  if (is_iplatam_country) {
+    adUnits_video=JSON.parse('{"code":"test-div-video","mediaTypes":{"video":{"playerSize":[640,360],"context":"instream","plcmt":1,"mimes":["video\/mp4","application\/javascript"],"protocols":[2,3,5,6,7],"linearity":1,"api":[1,2],"battr":[13,14],"skippable":true,"playersize":[640,360],"maxduration":30,"minduration":1,"placement":1,"skip":1,"playbackmethod":[3,4,5,6]}},"bids":[{"bidder":"appnexus","params":{"placementId":37360802}},{"bidder":"sovrn","params":{"tagid":"1308768"}},{"bidder":"rubicon","params":{"zoneId":4061179,"siteId":186826,"position":"atf","accountId":16946,"video":{"size_id":201}}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82058,"siteId":322114}}]}');
+  }
+
 function getDFPSection(data) {
   return data.adSlots[0].adUnit.split('/').at(1);
 }
@@ -420,9 +424,10 @@ function biddersBack() {
 window.setTimeout(() => { sendAdserverRequest(); }, 5000);
 function runAds() {// Using default.json
 var adUnits_s='[{"code":"div-gpt-ad-LDB1","mediaTypes":{"banner":{"sizes":[[728,90],[970,90],[970,250],[980,90],[980,250],[990,250],[981,90]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595052"}},{"bidder":"rubicon","params":{"zoneId":663036,"siteId":142576,"accountId":15366,"position":"atf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":54639,"siteId":99913}},{"bidder":"richaudience","params":{"pid":["8S3jMWeEhh","8fTLJJL0iQ"],"supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"4525457"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255657"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU1","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595057"}},{"bidder":"rubicon","params":{"zoneId":663050,"siteId":142576,"accountId":15366,"position":"atf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":40859,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"463Y4dJxIO","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"4525457"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255677"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU2","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595058"}},{"bidder":"rubicon","params":{"zoneId":663056,"siteId":142576,"accountId":15366,"position":"btf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":40974,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"TyBOAyqBxU","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"4525457"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255682"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU3","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595059"}},{"bidder":"rubicon","params":{"zoneId":663058,"siteId":142576,"accountId":15366,"position":"btf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":40975,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"0oOTDrARgE","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"4525457"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255687"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU4","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595060"}},{"bidder":"rubicon","params":{"zoneId":663060,"siteId":142576,"accountId":15366,"position":"btf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":40976,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"0DAxyDNUb7","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"4525457"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255692"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU5","mediaTypes":{"banner":{"sizes":[[300,250],[300,300]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595061"}},{"bidder":"rubicon","params":{"zoneId":663062,"siteId":142576,"accountId":15366,"position":"btf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":40977,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"LYTomdyjXa","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"pubmatic","params":{"publisherId":"161984","adSlot":"4525457"}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255697"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU6","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595065"}},{"bidder":"rubicon","params":{"zoneId":663092,"siteId":142576,"accountId":15366,"position":"btf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":54649,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"Uw1wgrtMVv","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255702"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-MPU7","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":"11595065"}},{"bidder":"rubicon","params":{"zoneId":663064,"siteId":142576,"accountId":15366,"position":"btf"}},{"bidder":"criteo","params":{"networkId":1080,"pubid":"108879"}},{"bidder":"equativ","params":{"networkId":1844,"pageId":648549,"formatId":54650,"siteId":99913}},{"bidder":"richaudience","params":{"pid":"1Zh3JDjj3w","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"ix","params":{"siteId":"1255707"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-SD","mediaTypes":{"banner":{"sizes":[[120,600],[120,1001]]}},"bids":[{"bidder":"richaudience","params":{"pid":"14UZpZwjFT","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]},{"code":"div-gpt-ad-SI","mediaTypes":{"banner":{"sizes":[[120,600],[120,1000]]}},"bids":[{"bidder":"richaudience","params":{"pid":"TUOQRhWOG4","supplyType":"site"}},{"bidder":"teads","params":{"placementId":202864,"pageId":187761}},{"bidder":"ttd","params":{"supplySourceId":"unidad","publisherId":"1"}},{"bidder":"taboola","params":{"publisherId":"1925071"}}]}]';
-      if (is_iplatam_country) {
-        adUnits_s='[{"code":"div-gpt-ad-LDB1","mediaTypes":{"banner":{"sizes":[[728,90],[970,90],[970,250],[980,90],[980,250],[990,250],[981,90]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"atf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":153801,"siteId":322114}}]},{"code":"div-gpt-ad-MPU1","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"atf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU2","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU3","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU4","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU5","mediaTypes":{"banner":{"sizes":[[300,250],[300,300]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU6","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU7","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-SD","mediaTypes":{"banner":{"sizes":[[120,600],[120,1001]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82219,"siteId":322114}}]},{"code":"div-gpt-ad-SI","mediaTypes":{"banner":{"sizes":[[120,600],[120,1000]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82219,"siteId":322114}}]}]';
-      }var adUnits=JSON.parse(adUnits_s);
+        if (is_iplatam_country) {
+          adUnits_s='[{"code":"div-gpt-ad-LDB1","mediaTypes":{"banner":{"sizes":[[728,90],[970,90],[970,250],[980,90],[980,250],[990,250],[981,90]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"atf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":153801,"siteId":322114}}]},{"code":"div-gpt-ad-MPU1","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"atf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU2","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU3","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU4","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU5","mediaTypes":{"banner":{"sizes":[[300,250],[300,300]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU6","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-MPU7","mediaTypes":{"banner":{"sizes":[[300,250],[300,300],[300,600]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82224,"siteId":322114}}]},{"code":"div-gpt-ad-SD","mediaTypes":{"banner":{"sizes":[[120,600],[120,1001]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82219,"siteId":322114}}]},{"code":"div-gpt-ad-SI","mediaTypes":{"banner":{"sizes":[[120,600],[120,1000]]}},"bids":[{"bidder":"appnexus","params":{"placementId":37306508}},{"bidder":"sovrn","params":{"tagid":"1306014"}},{"bidder":"rubicon","params":{"zoneId":4061181,"siteId":158960,"accountId":16946,"position":"btf"}},{"bidder":"equativ","params":{"networkId":3489,"pageId":1145805,"formatId":82219,"siteId":322114}}]}]';
+        }
+var adUnits=JSON.parse(adUnits_s);
 
 var adUnits_nc = JSON.parse(JSON.stringify(adUnits));
 var map = JSON.parse('{"div-gpt-ad-LDB1":"m","div-gpt-ad-LDB2":"mb","div-gpt-ad-MPU1":"r","div-gpt-ad-MPU2":"rb","div-gpt-ad-MPU3":"rc","div-gpt-ad-MPU4":"rd","div-gpt-ad-MPU5":"re","div-gpt-ad-MPU6":"rf","div-gpt-ad-MPU7":"rg","div-gpt-ad-MPU8":"ri","div-gpt-ad-MPU9":"rj","div-gpt-ad-SD":"sd","div-gpt-ad-SI":"si"}');
@@ -468,31 +473,44 @@ if (typeof pbjs !== 'undefined') {
     }
 		pbjs.que.push(function() {
 
-    let pbjs_config = {
-      useBidCache: true,
-      bidCacheFilterFunction: bid => bid.adUnitCode.indexOf('-video') === -1,
-      cache: {
-        url: 'https://prebid-cache.pbstck.com/cache'
-      },
-      userSync: {
-        filterSettings: {
-            iframe: {
-              bidders: ['richaudience', 'pubmatic', 'rubicon', 'appnexus'],
+      let pbjs_config = {
+    useBidCache: true,
+    bidCacheFilterFunction: bid => bid.adUnitCode.indexOf('-video') === -1,
+    cache: {
+      url: 'https://prebid-cache.pbstck.com/cache'
+    },
+    userSync: {
+      filterSettings: {
+          iframe: {
+              bidders: ['richaudience', 'rubicon', 'appnexus'],
               filter: 'include'
-            }
-        }
-      },
-			priceGranularity: "dense",
-			enableSendAllBids: true,
-      consentManagement: {
-        gdpr: {
-            cmpApi: 'iab',
-            timeout: 8000,
-            defaultGdprScope: true
-        }
-      },
-			rubicon: { singleRequest: true }
-    };
+          }
+      }
+    },
+    priceGranularity: "dense",
+    enableSendAllBids: true,
+    consentManagement: {
+      gdpr: {
+          cmpApi: 'iab',
+          timeout: 8000,
+          defaultGdprScope: true
+      }
+    },
+    rubicon: { singleRequest: true },
+    gvlMapping: { pubstack_server: 1408 }
+};
+
+    if (!is_iplatam_country) {
+  pbjs_config.s2sConfig = {
+    accountId: "3b580eaf-0a46-4c7f-b3f6-618e852d77a1",
+    enabled: true,
+    adapter: "prebidServer",
+    bidders: ["pubstack_server"],
+    endpoint: "https://prebid-server.pbstck.com/openrtb2/auction",
+    syncEndpoint: "https://prebid-server.pbstck.com/cookie_sync"
+  };
+
+    }
 		pbjs.setConfig(pbjs_config);
 
     if (!window.ueInitPrebid) {
@@ -1005,7 +1023,8 @@ if ('IntersectionObserver' in window) {
 window.dispatchEvent(new CustomEvent('ue-dfp-loaded'));    });
     function amz() {
     var ueConsentData = localStorage.getItem('ueConsentData');
-      if (!is_iplatam_country) {    apstag.init({
+    if (!is_iplatam_country) {
+    apstag.init({
         pubID: '3537',
         adServer: 'googletag',
         bidTimeout: 1e3,
@@ -1016,7 +1035,8 @@ window.dispatchEvent(new CustomEvent('ue-dfp-loaded'));    });
         videoAdServer: 'DFP',
         deals: true
     });
-      }    if (!window.ueApstagInit){
+    }
+    if (!window.ueApstagInit){
       document.dispatchEvent(new CustomEvent('ueApstagInit'));
       window.ueApstagInit = true;
     }
@@ -1281,109 +1301,6 @@ de 2023</span>Actualizado a las 11:06 h.</time></div></li></ul></nav></div></div
 <div class="schedule">
 <ol class="auto-items daylist">
 <li class="content-item">
-<span class="title-section-widget"><strong>Lunes</strong>14 de Diciembre de 2026</span>
-<ol>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-rugby"></i>
-<span class="dailyday">NFL</span>
-<strong class="dailyhour">02:15</strong>
-</div>
-<span class="dailycompetition">JORNADA 14</span>
-<h4 class="dailyteams">
-Green Bay Packers - Buffalo Bills
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>Cuatro
-</span>
-</li>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-balonmano"></i>
-<span class="dailyday">Balonmano</span>
-<strong class="dailyhour">17:30</strong>
-</div>
-<span class="dailycompetition">EUROPEO FEMENINO</span>
-<h4 class="dailyteams">
-Noruega - Espa�a
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>Teledeporte
-</span>
-</li>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-futbol"></i>
-<span class="dailyday">F�tbol</span>
-<strong class="dailyhour">19:30</strong>
-</div>
-<span class="dailycompetition">GALA GOLDEN BOY</span>
-<h4 class="dailyteams">
-Pau Cubars� (Tur�n)
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>Esport 3
-</span>
-</li>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-hockey"></i>
-<span class="dailyday">H. Hierba</span>
-<strong class="dailyhour">19:30</strong>
-</div>
-<span class="dailycompetition">PRO LEAGUE MASCULINA</span>
-<h4 class="dailyteams">
-Espa�a - Alemania
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>Teledeporte
-</span>
-</li>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-futbol"></i>
-<span class="dailyday">F�tbol</span>
-<strong class="dailyhour">20:30</strong>
-</div>
-<span class="dailycompetition">LALIGA HYPERMOTION</span>
-<h4 class="dailyteams">
-CD Eldense - FC Andorra
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
-</span>
-</li>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-futbol"></i>
-<span class="dailyday">F�tbol</span>
-<strong class="dailyhour">21:00</strong>
-</div>
-<span class="dailycompetition">LALIGA EA SPORTS</span>
-<h4 class="dailyteams">
-Espanyol - Celta
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>DAZN LALIGA
-</span>
-</li>
-<li class="dailyevent">
-<div class="dailytime">
-<i class="icon-futbol"></i>
-<span class="dailyday">F�tbol</span>
-<strong class="dailyhour">21:00</strong>
-</div>
-<span class="dailycompetition">PREMIER LEAGUE</span>
-<h4 class="dailyteams">
-Hull City - Tottenham
-</h4>
-<span class="dailychannel">
-<i class="icon-pantalla"></i>DAZN 1
-</span>
-</li>
-</ol>
-</li>
-<li class="content-item">
 <span class="title-section-widget"><strong>Martes</strong>15 de Diciembre de 2026</span>
 <ol>
 <li class="dailyevent">
@@ -1617,6 +1534,48 @@ Real Madrid - Bayern Munich
 <ol>
 <li class="dailyevent">
 <div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">NBA</span>
+<strong class="dailyhour">02:00</strong>
+</div>
+<span class="dailycompetition">LIGA REGULAR</span>
+<h4 class="dailyteams">
+San Antonio Spurs - Cleveland Cavaliers
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-triatlon"></i>
+<span class="dailyday">Olimpismo</span>
+<strong class="dailyhour">17:00</strong>
+</div>
+<span class="dailycompetition">COMIT� OL�MPICO ESPA�OL</span>
+<h4 class="dailyteams">
+Alfombra Roja (COE)
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-balonmano"></i>
+<span class="dailyday">Balonmano</span>
+<strong class="dailyhour">18:00</strong>
+</div>
+<span class="dailycompetition">EUROPEO FEMENINO</span>
+<h4 class="dailyteams">
+Pa�ses Bajos - Alemania
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
 <i class="icon-futbol"></i>
 <span class="dailyday">F�tbol</span>
 <strong class="dailyhour">18:30</strong>
@@ -1629,11 +1588,132 @@ Al Fayha - Al Nasser
 <i class="icon-pantalla"></i>M+ Vamos 2
 </span>
 </li>
-</ol>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Reus - Real Sociedad
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Liga de Campeones
+</span>
 </li>
-<li class="content-item">
-<span class="title-section-widget"><strong>Mi�rcoles</strong>16 de Diciembre de 2026</span>
-<ol>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Girona - Alav�s
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Liga de Campeones 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Castell�n - Albacete
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA 4
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">19:30</strong>
+</div>
+<span class="dailycompetition">EUROLIGA FEMENINA</span>
+<h4 class="dailyteams">
+Valencia Basket - Emlak Konut
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-hockey"></i>
+<span class="dailyday">H. Hierba</span>
+<strong class="dailyhour">19:30</strong>
+</div>
+<span class="dailycompetition">PRO LEAGUE MASCULINA</span>
+<h4 class="dailyteams">
+Espa�a - Pa�ses Bajos
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">LIGA F</span>
+<h4 class="dailyteams">
+Costa Adeje Tenerife - Deportivo Alav�s
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">EUROCUP</span>
+<h4 class="dailyteams">
+Jerusalem - Burgos
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">CHAMPIONS LEAGUE</span>
+<h4 class="dailyteams">
+Baskets Bonn - Joventut
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Esport 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">EUROLIGA FEMENINA</span>
+<h4 class="dailyteams">
+Basket Zaragoza - Estrella Roja Belgrado
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Arag�n TV
+</span>
+</li>
 <li class="dailyevent">
 <div class="dailytime">
 <i class="icon-baloncesto"></i>
@@ -1660,6 +1740,1468 @@ Maxima Roma - La Laguna Tenerife
 </h4>
 <span class="dailychannel">
 <i class="icon-pantalla"></i>M+ Vamos
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Arosa - Atl�tico
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Sant Andreu - Valencia
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Rayo Majadahonda - Osasuna
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Liga de Campeones 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Mirand�s - Deportivo
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">CHAMPIONS LEAGUE FEMENINA</span>
+<h4 class="dailyteams">
+Bayern M�nich - Barcelona
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>TV3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DE ITALIA</span>
+<h4 class="dailyteams">
+N�poles - Fiorentina
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 1
+</span>
+</li>
+</ol>
+</li>
+<li class="content-item">
+<span class="title-section-widget"><strong>Jueves</strong>17 de Diciembre de 2026</span>
+<ol>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">NBA</span>
+<strong class="dailyhour">01:00</strong>
+</div>
+<span class="dailycompetition">LIGA REGULAR</span>
+<h4 class="dailyteams">
+Washington Wizards - Boston Celtics
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">NBA</span>
+<strong class="dailyhour">03:30</strong>
+</div>
+<span class="dailycompetition">LIGA REGULAR</span>
+<h4 class="dailyteams">
+Los Angeles Lakers - Minnesota Timberwolves
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LIGA SAUD�</span>
+<h4 class="dailyteams">
+Al Hilal - Abha
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+C�diz - Sporting
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Andorra - Tenerife
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA 4
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:45</strong>
+</div>
+<span class="dailycompetition">EUROLIGA</span>
+<h4 class="dailyteams">
+Real Madrid - Valencia Basket
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Real �vila - Real Madrid
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Plus
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Granada - Athletic
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">CONFERENCE LEAGUE</span>
+<h4 class="dailyteams">
+Ajax - Getafe
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos 2
+</span>
+</li>
+</ol>
+</li>
+<li class="content-item">
+<span class="title-section-widget"><strong>Viernes</strong>18 de Diciembre de 2026</span>
+<ol>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">NBA</span>
+<strong class="dailyhour">01:00</strong>
+</div>
+<span class="dailycompetition">LIGA REGULAR</span>
+<h4 class="dailyteams">
+Dallas Mavericks - Philadelphia 76ers
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">NFL</span>
+<strong class="dailyhour">02:15</strong>
+</div>
+<span class="dailycompetition">JORNADA 15</span>
+<h4 class="dailyteams">
+San Francisco 49ers - Los Angeles Chargers
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">13:00</strong>
+</div>
+<span class="dailycompetition">COPA DEL REY</span>
+<h4 class="dailyteams">
+Sorteo Octavos de Final
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">16:00</strong>
+</div>
+<span class="dailycompetition">LIGA U</span>
+<h4 class="dailyteams">
+Barcelona Atl�tic - Basket Zaragoza
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Atl�tico Madrile�o - Algeciras
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-balonmano"></i>
+<span class="dailyday">Balonmano</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">LIGA ASOBAL</span>
+<h4 class="dailyteams">
+Granollers - Torrelavega
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Eurosport 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">LIGA U</span>
+<h4 class="dailyteams">
+Obradoiro - Unicaja
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">20:30</strong>
+</div>
+<span class="dailycompetition">COPA DE LA REINA</span>
+<h4 class="dailyteams">
+Badalona Women - Sevilla
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Esport3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:30</strong>
+</div>
+<span class="dailycompetition">EUROLIGA</span>
+<h4 class="dailyteams">
+Baskonia - Par�s
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">20:45</strong>
+</div>
+<span class="dailycompetition">SERIE A</span>
+<h4 class="dailyteams">
+Lecce - Inter
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">20:45</strong>
+</div>
+<span class="dailycompetition">EUROLIGA</span>
+<h4 class="dailyteams">
+FC Barcelona - Virtus
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Plus
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:15</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Ibiza - Murcia
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+</ol>
+</li>
+<li class="content-item">
+<span class="title-section-widget"><strong>S�bado</strong>19 de Diciembre de 2026</span>
+<ol>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-nieve"></i>
+<span class="dailyday">Esqu�</span>
+<strong class="dailyhour">11:45</strong>
+</div>
+<span class="dailycompetition">COPA DEL MUNDO</span>
+<h4 class="dailyteams">
+Val Gardena (Descenso)
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Eurosport 1
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F. Sala</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">LIGA PRIME FUTSAL</span>
+<h4 class="dailyteams">
+Jimbee Cartagena Costa C�lida - Illes Balears Palma Futsal
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">LIGA U</span>
+<h4 class="dailyteams">
+Valencia Basket - Fundaci�n CB Canarias
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">13:00</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Ponferradina - Bilbao Athletic
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">13:30</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Brentford - Newcastle
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 1
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">14:00</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+Sevilla - Racing
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">14:00</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+CE Sabadell - UD Las Palmas
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>l LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:00</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Manchester City - Hull City
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 1
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:00</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Leeds United - Fulham
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:00</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Bournemouth - Coventry City
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">Rugby</span>
+<strong class="dailyhour">16:00</strong>
+</div>
+<span class="dailycompetition">PREMIERSHIP</span>
+<h4 class="dailyteams">
+Leicester Tigers - Sale Sharks
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Deportes 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:15</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+Valencia CF - RCD Espanyol
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:15</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+Ceuta FC - SD Eibar
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:30</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Zaragoza - H�rcules
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">16:30</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Dur�n Maquinaria Ensino - Movistar Estudiantes
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-hockey"></i>
+<span class="dailyday">H. Patines</span>
+<strong class="dailyhour">16:30</strong>
+</div>
+<span class="dailycompetition">OK LIGA</span>
+<h4 class="dailyteams">
+Igualada - Calafell
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Esport 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">17:00</strong>
+</div>
+<span class="dailycompetition">SUPERCOPA ARABIA SAUD�</span>
+<h4 class="dailyteams">
+Al Qadisiya - Al Ahli
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Liga de Campeones 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">18:00</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+UCAM Murcia - Recoletas Salud
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">NCAA</span>
+<strong class="dailyhour">18:00</strong>
+</div>
+<span class="dailycompetition">PLAYOFFS</span>
+<h4 class="dailyteams">
+Iowa - Tennessee
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Deportes
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-balonmano"></i>
+<span class="dailyday">Balonmano</span>
+<strong class="dailyhour">18:15</strong>
+</div>
+<span class="dailycompetition">LIGA ASOBAL</span>
+<h4 class="dailyteams">
+Barcelona - Ademar Le�n
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Esport 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+CA Osasuna - Villarreal CF
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+Burgos - Girona FC
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+Real Sociedad B - C�rdoba CF
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Liverpool - Tottenham
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Plus
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">BUNDESLIGA</span>
+<h4 class="dailyteams">
+Leipzig- Borussia Dortmund
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Spar Girona - Innova TSN Legan�s
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Casademont Zaragoza - Baxi Ferrol
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Arag�n TV
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Hozono Global Jairis - Kutxabank Araski
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto 5
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:45</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Cultural - Avil�s
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">COPA DE LA REINA</span>
+<h4 class="dailyteams">
+Argual - Real Madrid
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Impulso 360 Estepona - Mirai Euskotren
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Azul Marino Mallorca - Inversus Gernika Bizkaia
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Celta Femxa Zorka - Meins Avenida
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto 4
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">19:30</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+Unicaja - Joventut
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-boxeo"></i>
+<span class="dailyday">Boxeo</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">PESO SUPERPLUMA</span>
+<h4 class="dailyteams">
+Nick Ball vs Anthony Cacace
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+FC Barcelona - Real Sociedad
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+UD Almer�a - Real Valladolid CF
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Lugo - Barakaldo
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+iLERNA Lleida - R�o Breog�n
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+</ol>
+</li>
+<li class="content-item">
+<span class="title-section-widget"><strong>Domingo</strong>20 de Diciembre de 2026</span>
+<ol>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">NFL</span>
+<strong class="dailyhour">02:15</strong>
+</div>
+<span class="dailycompetition">JORNADA 15</span>
+<h4 class="dailyteams">
+Chicago Bears - Buffalo Bills
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">NBA</span>
+<strong class="dailyhour">03:00</strong>
+</div>
+<span class="dailycompetition">LIGA REGULAR</span>
+<h4 class="dailyteams">
+LA Lakers - Denver Nuggets
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-nieve"></i>
+<span class="dailyday">Esqu�</span>
+<strong class="dailyhour">10:30</strong>
+</div>
+<span class="dailycompetition">COPA DEL MUNDO</span>
+<h4 class="dailyteams">
+Alta Badia (Eslalon Gigante)
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Eurosport 1
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Racing Ferrol - Zamora
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+Monbus Obradoiro - Leyma Coru�a
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+Kids&Us Manresa - FIATC Girona
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">Rugby</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">DIVISION DE HONOR</span>
+<h4 class="dailyteams">
+Union Esportiva Santboiana - Ampo Ordizia
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">Rugby</span>
+<strong class="dailyhour">12:00</strong>
+</div>
+<span class="dailycompetition">LIGA IBERDROLA</span>
+<h4 class="dailyteams">
+Rialta Crat Coru�a - Getxo Rugby
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">12:30</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+Valencia Basket - La Laguna Tenerife
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Plus
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F. Sala</span>
+<strong class="dailyhour">12:30</strong>
+</div>
+<span class="dailycompetition">LIGA PRIME</span>
+<h4 class="dailyteams">
+Barcelona - Wanapix
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Esport 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">14:00</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+Rayo - M�laga
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">14:00</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+Albacete BP - RCD Mallorca
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Replay
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">15:00</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Brighton & Hove Albion - Ipswich Town
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 1
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">15:00</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Nottingham Forest - Everton
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">15:00</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Sunderland - Crystal Palace
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:00</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Huesca - Real Madrid Castilla
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:15</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+RC Celta - Atl�tico de Madrid
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Plus
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">16:15</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+CD Tenerife - Real Oviedo
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">17:00</strong>
+</div>
+<span class="dailycompetition">SUPERCOPA ARABIA SAUD�</span>
+<h4 class="dailyteams">
+Al Nasser - Al Kholood
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Vamos
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">17:00</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+Surne Bilbao - Bar�a
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">17:30</strong>
+</div>
+<span class="dailycompetition">PREMIER LEAGUE</span>
+<h4 class="dailyteams">
+Arsenal - Manchester United
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 1
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">17:30</strong>
+</div>
+<span class="dailycompetition">LIGA FEMENINA ENDESA</span>
+<h4 class="dailyteams">
+Valencia Basket - Cadi la Seu
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:15</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+M�rida - Extremadura
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federaci�n
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+Alav�s - Elche
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+Getafe - Levante
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN LALIGA 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+Real Sporting - CD Legan�s
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">18:30</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+FC Andorra - C�diz CF
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">Baloncesto</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">LIGA ENDESA</span>
+<h4 class="dailyteams">
+Casademont Zaragoza - Real Madrid
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">NFL</span>
+<strong class="dailyhour">19:00</strong>
+</div>
+<span class="dailycompetition">JORNADA 15</span>
+<h4 class="dailyteams">
+Cleveland Browns - New York Giants
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 2
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">COPA DE LA REINA</span>
+<h4 class="dailyteams">
+Logro�o United - Barcelona
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Teledeporte
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-boxeo"></i>
+<span class="dailyday">Boxeo</span>
+<strong class="dailyhour">20:00</strong>
+</div>
+<span class="dailycompetition">PESO PESADO</span>
+<h4 class="dailyteams">
+Tony Yoka vs Jarrell Miller
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 4
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">20:30</strong>
+</div>
+<span class="dailycompetition">1� RFEF</span>
+<h4 class="dailyteams">
+Villarreal B - Sant Andreu
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>Movistar Primera Federacion
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">LALIGA EA SPORTS</span>
+<h4 class="dailyteams">
+Deportivo - Real Madrid
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN LALIGA
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-futbol"></i>
+<span class="dailyday">F�tbol</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">LALIGA HYPERMOTION</span>
+<h4 class="dailyteams">
+CD Castell�n - Granada CF
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>LALIGA TV HYPERMOTION
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">Rugby</span>
+<strong class="dailyhour">21:00</strong>
+</div>
+<span class="dailycompetition">TOP 14</span>
+<h4 class="dailyteams">
+Bordeaux-B�gles - Section Paloise
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>M+ Deportes
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-baloncesto"></i>
+<span class="dailyday">NBA</span>
+<strong class="dailyhour">21:30</strong>
+</div>
+<span class="dailycompetition">LIGA REGULAR</span>
+<h4 class="dailyteams">
+Houston Rockets - Toronto Raptors
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN Baloncesto 3
+</span>
+</li>
+<li class="dailyevent">
+<div class="dailytime">
+<i class="icon-rugby"></i>
+<span class="dailyday">NFL</span>
+<strong class="dailyhour">22:25</strong>
+</div>
+<span class="dailycompetition">JORNADA 15</span>
+<h4 class="dailyteams">
+Las Vegas Raiders - Denver Broncos
+</h4>
+<span class="dailychannel">
+<i class="icon-pantalla"></i>DAZN 1
 </span>
 </li>
 </ol>
